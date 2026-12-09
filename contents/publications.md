@@ -1,7 +1,7 @@
 - Paine, S., Lorimer, D. R., Sirota, S., Doskoch, G. M., Tabassum, S., Flanagan, M., et al. (2026). A targeted search for fast radio bursts from magnetars in elliptical galaxies. Monthly Notices of the Royal Astronomical Society, 552(4), stag1794, OUP. [[Paper]](https://doi.org/10.1093/mnras/stag1794)
 
 
-- Kania, J. W., Paine, S., Doskoch, G. M., Tabassum, S., Sirota, S., Flanagan, M., et al. (2026). Twenty-four thousand hours of GREENBURST observations with the GBT. Monthly Notices of the Royal Astronomical Society, 548(2), stag665, OUP. [[Paper]](doi:10.1093/mnras/stag665)
+- Kania, J. W., Paine, S., Doskoch, G. M., Tabassum, S., Sirota, S., Flanagan, M., et al. (2026). Twenty-four thousand hours of GREENBURST observations with the GBT. Monthly Notices of the Royal Astronomical Society, 548(2), stag665, OUP. [[Paper]](https://doi:10.1093/mnras/stag665)
 
 - Kania, Joseph William, "Applications of Digital Filters in Radio Astronomy" (2023). Graduate Theses, Dissertations, and Problem Reports. 12243. [[Paper]](https://researchrepository.wvu.edu/etd/12243)
 
