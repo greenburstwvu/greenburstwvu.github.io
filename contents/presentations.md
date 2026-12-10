@@ -1,4 +1,4 @@
--Lorimer, Duncan. 'Listening Between the Lines: Transient Radio Astronomy with GREENBURST'. Hong Kong Institute for Astronomy and Astrophysics Colloquium Series, December 2026.
+- Lorimer, Duncan. 'Listening Between the Lines: Transient Radio Astronomy with GREENBURST'. Hong Kong Institute for Astronomy and Astrophysics Colloquium Series, December 2026.
 
 - Paine, Susie. ['A targeted search for fast radio bursts from magnetars in elliptical galaxies'](https://www.youtube.com/watch?v=GVqwDFXYgMQ). Green Bank Observatory Community Webinar, October 2026.
 
